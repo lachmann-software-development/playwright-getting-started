@@ -1,0 +1,16 @@
+{
+  "name": "playwright-demo",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:ui": "npx playwright test --ui",
+    "codegen": "npx playwright codegen https://playwright.dev"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.2"
+  },
+  "author": "Stefan",
+  "license": "MIT",
+  "description": "Package.json filens syfte är att visa projektets metadata, node_moduler som används och npm-scripts för att köra node.js projekt i detta fall Playwright",
+  "homepage": "https://docs.npmjs.com/cli/v10/using-npm/scripts"
+}
